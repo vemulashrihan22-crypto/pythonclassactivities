@@ -1,0 +1,9 @@
+student={"name":"shrihan","age":11}
+print(student)
+student["age"]=12
+print(student)
+student["gender"]="male"
+print(student)
+print(student.keys())
+print(student.values())
+print(student.items())

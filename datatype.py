@@ -1,0 +1,12 @@
+weight=104.67
+print(int(weight))
+value=1029
+print(float(value))
+word='absolute'
+print(len(word))
+weight=4632756840283204802480302984289304
+x=str(weight)
+print(len(x))
+print(word[4])
+print(word[2:5:1])
+print(word[::-1])
